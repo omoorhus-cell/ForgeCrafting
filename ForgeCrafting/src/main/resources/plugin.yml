@@ -1,0 +1,15 @@
+name: ForgeCrafting
+version: '1.0'
+main: org.tekkabyte.forgeCrafting.ForgeCrafting
+api-version: '1.21'
+author: tekkabyte
+depend: [ProtocolLib]
+commands:
+  stations:
+    description: Manage crafting stations
+    usage: /stations
+    permission: craftstations.admin
+
+permissions:
+  craftstations.admin:
+    default: op

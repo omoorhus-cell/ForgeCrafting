@@ -1,0 +1,23 @@
+hologram:
+  line-spacing: 0.27
+  top-offset: 1.55
+  item-offset: 1.05
+  requirements-gap: 0.25
+  min-above-block: 0.5
+  item-clearance: 0.55
+
+messages:
+  prefix: "§x§5§3§C§F§F§F§l✦ §f"
+  created: "{prefix}Created station §b{id}§f."
+  deleted: "{prefix}Deleted station §b{id}§f."
+  bound: "{prefix}Bound station §b{id}§f to this block."
+  outputSet: "{prefix}Set output for §b{id}§f."
+  reqAdded: "{prefix}Added requirement §e{amount}x§f {item} §7to §b{id}§7."
+  needHoldItem: "{prefix}Hold an item in your main hand."
+  notFound: "{prefix}Station §b{id}§f not found."
+  startBind: "{prefix}Now right-click a block with the wand to bind station §b{id}§f."
+  craftSuccess: "{prefix}Crafted §a{item}§f!"
+  craftMissing: "{prefix}Missing requirements:"
+  craftMissingLine: " §7- §c{amount}x§f {item}"
+  noPermission: "{prefix}No permission."
+stations: {}
